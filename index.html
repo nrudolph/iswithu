@@ -4,242 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ISWITHU</title>
-  <meta name="description" content="ISWITHU is an platform rooted in spiritual energy and the belief that you are never alone." />
+  <meta name="description" content="Sound for the soul. An electronic music platform rooted in the belief that you are never alone." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ── CUSTOM HEART CURSOR ── -->
-  <div id="cursor-star" aria-hidden="true">
-    <svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
-      <!-- Yellow heart -->
-      <path d="M15,26 C15,26 3,18 3,10 C3,6 6,3 10,3 C12.5,3 14.5,4.5 15,6 C15.5,4.5 17.5,3 20,3 C24,3 27,6 27,10 C27,18 15,26 15,26Z" fill="#ffd400"/>
-    </svg>
-  </div>
-  <div id="cursor-ring-star" aria-hidden="true"></div>
-
-  <!-- ── NAV ── -->
-  <nav id="nav">
-    <div class="nav-inner">
-      <a class="nav-logo" href="#hero">is<em>With</em>U</a>
-      <ul class="nav-links">
-        <li><a href="#about">Vision</a></li>
-        <li><a href="#join">Join</a></li>
-        <li><a href="#meaning">About</a></li>
-      </ul>
-      <button class="burger" id="burger" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- ── MOBILE MENU ── -->
-  <div class="mob" id="mob">
-    <button class="mob-x" id="mobX">✕</button>
-    <nav>
-      <a href="#about"   class="mob-a">Vision</a>
-      <a href="#join"    class="mob-a">Join</a>
-      <a href="#meaning" class="mob-a">About</a>
-    </nav>
-  </div>
-
-  <!-- ── HERO ── -->
-  <section id="hero">
-    <canvas id="heroCanvas"></canvas>
-
-    <!-- Spinning ring with circular text -->
-    <div class="spin-ring" id="spinRing">
-      <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <path id="cp" d="M 80 80 m -62 0 a 62 62 0 1 1 124 0 a 62 62 0 1 1 -124 0"/>
-        </defs>
-        <text class="ring-text">
-          <textPath href="#cp">
-            IS WITH YOU ···· IS WITH US ···· IS WITH ME ····
-          </textPath>
-        </text>
-      </svg>
+  <main>
+    <div class="logo-wrap">
+      <img src="pictures/ISWITHU.svg" alt="ISWITHU" class="logo" />
     </div>
 
-    <div class="hero-content">
-     <!-- <p class="hero-label cs">Electronic Music Platform</p> -->
-      <h1 class="hero-wm">
-        <span class="wm-w">is</span><em class="wm-g">With</em><span class="wm-w">U</span>
-      </h1>
-      <p class="hero-sub cs">Sound for the soul. An music platform built on the belief<br>that you are never alone.</p>
-      <div class="hero-btns cs">
-        <a href="#about" class="btn btn-gold">Our Vision</a>
-        <a href="#join"  class="btn btn-outline">Join the Collective</a>
-      </div>
-    </div>
+    <p class="tagline">Music for the soul.</p>
 
-    <div class="hero-scroll-cue">
-      <div class="sc-line"></div>
-    </div>
-  </section>
+  </main>
 
-  <!-- ── TICKER 1 ── -->
-  <div class="ticker-band" aria-hidden="true">
-    <div class="ticker-track">
-      <span class="ticker-item">ELECTRONIC MUSIC</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">DJ MIX SETS</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">SPIRITUAL VIBES</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">COLLECTIVE</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">UPLIFTING SOUNDS</span>
-      <span class="ticker-star">★</span>
-    </div>
-  </div>
+  <a class="corner-btn corner-left" id="contact"></a>
+  <a class="corner-btn corner-right" href="https://iswithu.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>
 
-  <!-- ── PLATFORM / Vision ── -->
-  <section id="about" class="sec">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-left">
-          <span class="label cs">Vision</span>
-          <h2 class="sec-h cs">More than<br/>a platform.</h2>
-          <p class="body-text cs">ISWITHU brings together music artists around a shared energy — high vibration, deep feeling, and the unshakeable belief that music is a spiritual act.</p>
-          <div class="about-badge cs">
-            <div class="ab-center">★</div>
-            <span>2026</span>
-          </div>
-        </div>
-        <div class="about-right">
-          <div class="feature-list">
-            <div class="feature cs">
-              <span class="f-num">01</span>
-              <div>
-                <h3 class="f-title">Artists First</h3>
-                <p>A home for music creators — we host, amplify, and grow together from day one.</p>
-              </div>
-            </div>
-            <div class="feature cs">
-              <span class="f-num">02</span>
-              <div>
-                <h3 class="f-title">DJ Mix Sets</h3>
-                <p>Long-form electronic journeys. High-energy euphoria and deep ambient explorations, all in one place.</p>
-              </div>
-            </div>
-            <div class="feature cs">
-              <span class="f-num">03</span>
-              <div>
-                <h3 class="f-title">Future Label</h3>
-                <p>Releases and events are planned. The foundation is being built with care and intention.</p>
-              </div>
-            </div>
-            <div class="feature cs">
-              <span class="f-num">04</span>
-              <div>
-                <h3 class="f-title">The Belief</h3>
-                <p>Every artist here knows something greater moves through their music. That is what makes the difference.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <script>
+    const a = document.getElementById('contact');
+    a.href = 'mailto:' + 'contact' + '@' + 'iswithu.com';
+    a.textContent = 'contact';
+  </script>
 
-  <!-- ── TICKER 2 (RTL) ── -->
-  <div class="ticker-band ticker-rtl" aria-hidden="true">
-    <div class="ticker-track">
-      <span class="ticker-item">⤴LIFTED</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">JOIN THE COLLECTIVE</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">⤴LIFTED</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">JOIN THE COLLECTIVE</span>
-      <span class="ticker-star">★</span>
-    </div>
-  </div>
-
-  <!-- ── JOIN THE COLLECTIVE ── -->
-  <section id="join" class="sec sec-deeper">
-    <div class="container">
-      <div class="join-collective cs">
-        <span class="label">Open Call</span>
-        <h2 class="sec-h">We're looking<br/>for artists.</h2>
-        <p class="body-text" style="max-width:600px; margin:0 auto 2rem;">ISWITHU is building a collective of music artists — DJs, producers, ambient explorers, live-set performers. If your music carries energy, depth, and something beyond just sound, we want to hear from you.</p>
-
-        <div class="join-what">
-          <div class="join-card cs">
-            <span class="jc-icon">🎧</span>
-            <h3 class="f-title">DJs & Mix Artists</h3>
-            <p>You craft long-form sets that take listeners on a journey. High energy or deep ambient — both welcome.</p>
-          </div>
-          <div class="join-card cs">
-            <span class="jc-icon">🎹</span>
-            <h3 class="f-title">Producers</h3>
-            <p>You make original music with intention. Future releases and label distribution are on the roadmap.</p>
-          </div>
-          <div class="join-card cs">
-            <span class="jc-icon">✦</span>
-            <h3 class="f-title">Believers</h3>
-            <p>You resonate with the conviction behind ISWITHU — that music is spiritual and you are never truly alone.</p>
-          </div>
-        </div>
-
-        <div class="join-cta cs">
-          <p class="body-text">Ready to be part of this? Reach out — introduce yourself and share your sound.</p>
-          <button class="btn btn-gold" id="contactBtn" type="button">Get in Touch ★</button>
-          <p class="join-copied" id="joinCopied"></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── TICKER 3 ── -->
-  <div class="ticker-band" aria-hidden="true">
-    <div class="ticker-track">
-      <span class="ticker-item">JOIN THE COLLECTIVE</span>
-      <span class="ticker-star">★</span>
-      <span class="ticker-item">OPEN FOR ARTISTS</span>
-      <span class="ticker-star">★</span>
-    </div>
-  </div>
-
-  <!-- ── MEANING ── -->
-  <section id="meaning" class="sec sec-deepest">
-    <canvas id="meaningCanvas"></canvas>
-    <div class="container">
-      <div class="meaning-body cs">
-        <span class="label label-gold">About</span>
-        <div class="manifesto">
-          <p>In every beat.</p>
-          <p>In every frequency.</p>
-          <p>In the silence between the notes —</p>
-          <p class="m-em">You are not alone.</p>
-        </div>
-        <div class="meaning-rule"></div>
-        <div class="meaning-prose">
-          <p>ISWITHU is a name that carries a conviction.</p>
-          <p>Every artist on this platform makes music knowing that something greater moves through them. That's what we are built on.</p>
-        </div>
-        <div class="meaning-wm">is<em>With</em>U</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── FOOTER ── -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <span class="footer-logo">is<em>With</em>U</span>
-      </div>
-      <nav class="footer-nav">
-        <a href="#about">Vision</a>
-        <a href="#join">Join</a>
-        <a href="#meaning">About</a>
-      </nav>
-      <span class="footer-copy">© 2026 ISWITHU ★</span>
-    </div>
-  </footer>
-  <script src="main.js"></script>
 </body>
 </html>
